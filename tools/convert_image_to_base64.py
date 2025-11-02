@@ -29,13 +29,13 @@ class ImageToBase64ConverterComponent(Component):
     # output definitions
     outputs = [
         Output(
-            display_name="Base64 Data URI",
-            name="data_uri", # This name MUST match a key in the returned dict
+            display_name="Raw Base64 String",
+            name="base64_string", # This name MUST match a key in the returned dict
             method="convert_image",
         ),
         Output(
-            display_name="Raw Base64 String",
-            name="base64_string", # This name MUST match a key in the returned dict
+            display_name="Base64 Data URI",
+            name="data_uri", # This name MUST match a key in the returned dict
             method="convert_image",
         ),
     ]
